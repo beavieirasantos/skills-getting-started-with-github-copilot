@@ -1,16 +1,11 @@
-# Getting Started with GitHub Copilot
+# Autoeletric
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+Site de uma loja virtual fictícia de veículos autopropelidos elétricos e acessórios, com compra online e retirada presencial em Curitiba/PR.
 
-Hey beavieirasantos!
+**Funcionalidades:** catálogo com busca, filtro e ordenação; carrinho com limite de estoque; cadastro (somente maiores de 18 anos) e login; resumo da compra; acompanhamento do status do pedido; páginas de retirada e regras de circulação (CONTRAN 996/2023); botão de modo claro/escuro; vídeo institucional e áudio com dicas de segurança na página Sobre.
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+**Tecnologias:** HTML5, CSS3, JavaScript e Bootstrap 5.3. Os dados ficam no `localStorage` do navegador, sem servidor.
 
-Remember, it's self-paced so feel free to take a break! ☕️
+**Como usar:** abra o `index.html` no navegador. A documentação completa está na pasta `doc/`.
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/beavieirasantos/skills-getting-started-with-github-copilot/issues/1)
-
----
-
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
-
+***Projeto acadêmico:*** Beatriz Vieira dos Santos e João Vitor Rodrigues Araújo.
